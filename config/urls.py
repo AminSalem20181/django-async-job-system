@@ -38,7 +38,7 @@ urlpatterns = [
     ),
 
     path(
-        "api/jobs/",
+        "api/",
         include("jobs.api.urls"),
     ),
 ]
